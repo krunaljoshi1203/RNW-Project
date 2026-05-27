@@ -1,0 +1,200 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+a{
+    text-decoration: none;
+}
+
+.call-info a{
+    color: rgb(196, 193, 193);
+    font-size: 13px;
+}
+
+.call-info a:hover{
+    color: red;
+}
+
+.span-size{
+    font-size: 15px;
+}
+
+.social-info{
+   color: rgb(196, 193, 193);
+}
+
+.social-info a:hover{
+    color: red;
+}
+
+.bi-mortarboard-fill{
+    font-size: 20px;
+    color: red;
+    border: 1px solid black;
+    padding:10px 12px;
+    text-align: center;
+    background-color: black;
+    border-radius: 10px;
+}
+
+.nav-container{
+    position: sticky;
+}
+
+.red{
+    font-family:sans-serif;
+    font-weight: 800;
+    color: red;
+    font-size: 20px;
+}
+
+.black{
+    font-weight: 800;
+    color: black;
+    font-size: 20px;
+
+}
+
+.sec{
+    font-family:sans-serif;
+    color:rgb(123, 124, 125);
+    font-weight: 800;
+    font-size: 12px;
+}
+
+.navbar{
+    font-family:sans-serif;
+    color: gray;
+}   
+
+.apply-now{
+    font-size: 18px
+}
+
+.pages li a:hover{
+    color: red;
+    border-bottom: 2px solid red;
+}
+
+.hero{
+    background-image:linear-gradient(rgba(0, 0, 0, 0.808)),url('./images/institute.jpg');
+    overflow: hidden;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+}
+
+.welcome{
+    color:rgb(187, 184, 184);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    letter-spacing: 2px;
+}
+
+.hero-content{
+    display: flex;
+    flex-direction: column;
+    /* background-color: aqua;   */
+    height: 100%;
+  
+}
+
+.hero-side-img {
+    overflow: hidden;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: antiquewhite;
+    height: 370px;
+    width:370px;
+}
+
+.about{
+    padding: 5% 0px;
+}
+
+.about div img:hover{
+    transform: scale(1.1);
+    transition: 0.5s;
+}
+
+.about-card{
+    border-left: 5px solid rgb(214, 2, 2);
+}
+
+.our-courses{
+    padding: 5% 0px;
+    background-color: rgb(227, 228, 230);
+}
+
+.icon{
+    font-size: 40px;
+    color: red;
+    border: 1px solid black;
+    padding:10px 12px;
+    text-align: center;
+    background-color: black;
+    border-radius: 50%;
+}
+
+.ct{
+    font-size: 14px;
+    color: rgb(138, 138, 138);
+}
+
+.courses-card:hover{
+    transform:translate(0px , -10px);
+    transition: 0.5s;
+}
+
+.courses-card:hover .icon{
+    background-color: red;
+    border: none;
+    color: white;
+    transition: 0.1s;
+}
+
+.Why-Choose-Us{
+    padding: 5% 0px;
+    background-color: rgb(255, 255, 255);
+}
+
+.icon2{
+    border-radius: 50%;
+    color: red;
+    padding: 20px;
+    font-size: 28px;
+    background-color: whitesmoke;
+}
+
+.choose-card{
+    padding-top: 20px;
+}
+
+.choose-card:hover{
+    background-color:whitesmoke ;
+    box-shadow: 0px 0px 20px 10px whitesmoke;
+}
+
+.choose-content{
+    background: transparent;
+    
+}
+
+.person img{
+    border: 2px solid red;
+    border-radius: 50%;
+    height: 80px;
+}
+
+.Faculty{
+     padding: 5% 0px;
+    background-color: rgb(227, 228, 230);
+}
+
+.Faculty-card:hover{
+    transform: translate(0px, -10px);
+    transition: 0.5s;
+}
